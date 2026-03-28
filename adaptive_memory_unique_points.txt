@@ -1,0 +1,64 @@
+ONE-LINE UNIQUE ANSWER (USE THIS FIRST)
+
+“We don’t just remind users — we decide when they should be reminded based on how memory actually works.”
+
+WHAT’S ACTUALLY UNIQUE
+
+1. Memory-Based System (NOT time-based)
+Normal apps:
+“Remind me at 5 PM”
+
+Your system:
+“You’re about to forget → revise now”
+
+Unique:
+Based on human memory, not user guesswork
+
+2. Real-Time Forgetting Simulation
+Days → Minutes compression
+Users can see:
+- memory decay
+- reminder triggering
+
+Unique:
+We made an invisible cognitive process visible
+
+3. Adaptive Scheduling
+- Interval increases after revision
+- Memory becomes stronger
+
+Unique:
+System evolves with user performance
+
+4. Zero Effort for User
+- No setup
+- No manual scheduling
+
+Unique:
+User just adds topic, system handles everything
+
+5. Multi-Lesson Intelligence
+- Each topic has its own timeline
+- Independent tracking
+
+Unique:
+Parallel memory tracking
+
+6. Visibility and Clarity
+- Due Now
+- Upcoming
+- Strong
+
+Unique:
+User knows exactly what to focus on
+
+BEST ANSWER
+
+Most systems are time-based and user-driven.
+Our system is memory-based and automatic.
+
+We simulate forgetting in real-time, adapt based on user interaction, and guide the user on what to revise.
+
+FINAL LINE
+
+We turned remembering into a system, not a habit.

@@ -1,0 +1,25 @@
+MNEMOSYNE: ADAPTIVE MEMORY SYSTEM - KEY PROJECTIONS & HIGHLIGHTS
+
+PROJECT OVERVIEW:
+Mnemosyne is a smart study system that predicts forgetting cycles using the Ebbinghaus Forgetting Curve. It automatically schedules reviews to ensure long-term retention with 100% effort efficiency.
+
+CORE HIGHLIGHTS:
+- Adaptive Scheduling: Intervals increase (1m -> 3m -> 10m -> 15m -> 30m) to lock in memory.
+- Fast Study Mode: Compresses days into minutes for real-time demonstration.
+- Student-Friendly UI: Professional, jargon-free dashboard for high engagement.
+- Real-time Sync: Globally active reminders across all app views.
+
+FUTURE EXTENSIONS & IMPROVEMENTS:
+1. AI Personalized Learning: Adapts to individual memory decay rates per user.
+2. Cross-Platform Experience: Native Mobile (iOS/Android) and Desktop apps.
+3. Notification System: External alerts via Email, SMS, or Telegram bots.
+4. Social Learning: Shared study tracks and competitive retention leaderboards.
+5. Advanced Insights: Heatmaps showing memory strength across different subjects.
+
+TECHNICAL STACK SUMMARY:
+- Frontend: React 19 + Tailwind CSS + Lucide Icons
+- Backend: Node.js + Express.js
+- Database: SQLite (Fast, locally persistent)
+- Real-time: Socket.io for live study alerts
+
+Mnemosyne makes learning permanent, one review at a time 👋.
